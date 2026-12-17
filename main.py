@@ -1,5 +1,7 @@
 # SPDX-License-Identifier: MIT
 """The Pillow's Alibi: one funny line, softest witness alive."""
+# The joke: eight hours of holding a head, framed as a crime.
+# The twist: the blanket, not the pillow, drove the getaway car.
 import os
 from pathlib import Path
 TEXT = (
